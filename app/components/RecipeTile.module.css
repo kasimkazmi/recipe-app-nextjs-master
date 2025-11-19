@@ -1,0 +1,28 @@
+.recipeTile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.recipeTile:hover {
+  transform: translateY(-4px);
+}
+
+.recipeTileImg {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.recipeTileName {
+  max-width: 200px;
+  text-align: center;
+  margin: 12px 0px;
+  font-weight: 500;
+}
+
